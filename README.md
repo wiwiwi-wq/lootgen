@@ -24,11 +24,9 @@ cd lootgen
 **2. Создать и активировать виртуальное окружение**
 
 ```bash
-# Linux / macOS
 python -m venv venv
 source venv/bin/activate
 
-# Windows
 python -m venv venv
 venv\Scripts\activate
 ```
